@@ -1,0 +1,9 @@
+# El taller pide subir solo los scripts C#: se ignora todo lo demás
+/*
+!/.gitignore
+!/README.md
+!/Assets/
+/Assets/*
+!/Assets/Scripts/
+!/Assets/Editor/
+*.meta
